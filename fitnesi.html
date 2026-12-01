@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="All gyms with a filter and a comparison table.">
-    <title>Gyms | ALLINGYMS</title>
+    <meta name="description" content="Full information about the selected gym.">
+    <title>Gym details | ALLINGYMS</title>
     <meta name="theme-color" content="#0b0c0e">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,9 +30,11 @@
             </nav>
         </div>
     </header>
-    <main id="main">
-        <!-- PASTE THE NEW <main> CONTENT FOR HAPI 10 HERE (filter + comparison table) -->
-    </main>
+  <main id="main">
+    <!-- The content is built by js/gyms.js from ?id= in the address -->
+    <div id="detajet"></div>
+    <noscript><p class="container section">Enable JavaScript to see the details.</p></noscript>
+  </main>
     <footer class="site-footer">
         <div class="container">
             <div class="footer-col">
