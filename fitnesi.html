@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Full information about the selected gym.">
+    <title>Gym details | ALLINGYMS</title>
+    <meta name="theme-color" content="#0b0c0e">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header inner">
+            <a class="logo" href="index.html" aria-label="ALLINGYMS - Home">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M4 18v12M10 12v24M38 12v24M44 18v12M10 12v24M38 12v24M44 18v12M10 24h28"/></svg>
+                <span>ALL<span class="accent">IN</span>GYMS</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="fitnesat.html" class="active" aria-current="page">Gyms</a></li>
+                    <li><a href="login.html">Log in</a></li>
+                    <li><a href="register.html" class="nav-cta">Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+  <main id="main">
+    <!-- The content is built by js/gyms.js from ?id= in the address -->
+    <div id="detajet"></div>
+    <noscript><p class="container section">Enable JavaScript to see the details.</p></noscript>
+  </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <section class="footer-col">
+                    <h3>ALLINGYMS</h3>
+                    <p>Find the gym that suits you and see all its information in one place</p>
+                </section>
+                <section class="footer-col">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="fitnesat.html">Gyms</a></li>
+                        <li><a href="login.html">Log in</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </section>
+                <section class="footer-col">
+                    <h3>Gyms</h3>
+                    <ul>
+                        <li><a href="fitnesi.html?id=energym">Energym</a></li>
+                        <li><a href="fitnesi.html?id=flexgym">FlexGym</a></li>
+                        <li><a href="fitnesi.html?id=letsgo">LetsGo Gym</a></li>
+                        <li><a href="fitnesi.html?id=sevengym">SevenGym</a></li>
+                        <li><a href="fitnesi.html?id=powerpilates">PowerPilates KS</a></li>
+                        <li><a href="fitnesi.html?id=crossfit">CrossFit Prishtina</a></li>
+                        <li><a href="fitnesi.html?id=jjkick">JJKick Boxing</a></li>
+                    </ul>
+                </section>
+            </div>
+            <p class="footer-bottom">&copy; <span id="year">2026</span> ALLINGYMS. Project for the course Web Design and Development.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/gyms.js"></script>
+</body>
+</html>

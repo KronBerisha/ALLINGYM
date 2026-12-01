@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create a new ALLINGYMS account.">
+    <title>Register | ALLINGYMS</title>
+    <meta name="theme-color" content="#0b0c0e">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header inner">
+            <a class="logo" href="index.html" aria-label="ALLINGYMS - Home">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M4 18v12M10 12v24M38 12v24M44 18v12M10 12v24M38 12v24M44 18v12M10 24h28"/></svg>
+                <span>ALL<span class="accent">IN</span>GYMS</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="fitnesat.html">Gyms</a></li>
+                    <li><a href="login.html">Log in</a></li>
+                    <li><a href="register.html" class="active nav-cta" aria-current="page">Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+  <main id="main" class="auth-page">
+    <section class="auth-box">
+      <h1>Register</h1>
+      <p>Create your account and choose the gym you like.</p>
+
+      <form class="form" id="registerForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="emri">First name</label>
+            <input type="text" id="emri" name="emri" autocomplete="given-name">
+            <span class="error" id="emriErr"></span>
+          </div>
+          <div class="field">
+            <label for="mbiemri">Last name</label>
+            <input type="text" id="mbiemri" name="mbiemri" autocomplete="family-name">
+            <span class="error" id="mbiemriErr"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="name@email.com" autocomplete="email">
+          <span class="error" id="emailErr"></span>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="datelindja">Date of birth</label>
+            <input type="date" id="datelindja" name="datelindja">
+            <span class="error" id="dateErr"></span>
+          </div>
+          <div class="field">
+            <label for="fitnesi">Preferred gym</label>
+            <select id="fitnesi" name="fitnesi">
+              <option value="energym">Energym</option>
+              <option value="flexgym">FlexGym</option>
+              <option value="letsgo">LetsGo Gym</option>
+              <option value="sevengym">SevenGym</option>
+              <option value="powerpilates">PowerPilates KS</option>
+              <option value="crossfit">CrossFit Prishtina</option>
+              <option value="jjkick">JJKick Boxing</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <div class="choices">
+            <label><input type="radio" name="gjinia" value="male"> Male</label>
+            <label><input type="radio" name="gjinia" value="female"> Female</label>
+          </div>
+          <span class="error" id="gjiniaErr"></span>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your goals (optional)</legend>
+          <div class="choices">
+            <label><input type="checkbox" name="qellimi" value="muscle"> Muscle</label>
+            <label><input type="checkbox" name="qellimi" value="weight-loss"> Weight loss</label>
+            <label><input type="checkbox" name="qellimi" value="fitness"> Fitness</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" name="password" placeholder="Min. 8 characters and a number" autocomplete="new-password">
+            <button type="button" class="toggle-pass" data-target="password" aria-pressed="false">Show</button>
+          </div>
+          <div class="strength" aria-live="polite">
+            <div class="strength-bar"><span id="strengthFill"></span></div>
+            <small id="strengthText">Password strength</small>
+          </div>
+          <span class="error" id="passErr"></span>
+        </div>
+
+        <div class="field">
+          <label for="password2">Repeat password</label>
+          <div class="password-wrap">
+            <input type="password" id="password2" name="password2" autocomplete="new-password">
+            <button type="button" class="toggle-pass" data-target="password2" aria-pressed="false">Show</button>
+          </div>
+          <span class="error" id="pass2Err"></span>
+        </div>
+
+        <div class="field">
+          <div class="choices">
+            <label><input type="checkbox" id="kushtet" name="kushtet"> I accept the terms of use</label>
+          </div>
+          <span class="error" id="kushtetErr"></span>
+        </div>
+
+        <div class="form-message" id="formMsg" role="status"></div>
+
+        <button type="submit" class="btn btn-block">Create account</button>
+      </form>
+
+      <p class="form-foot">Already have an account? <a href="login.html">Log in here</a></p>
+    </section>
+  </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <section class="footer-col">
+                    <h3>ALLINGYMS</h3>
+                    <p>Find the gym that suits you and see all its information in one place</p>
+                </section>
+                <section class="footer-col">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="fitnesat.html">Gyms</a></li>
+                        <li><a href="login.html">Log in</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </section>
+                <section class="footer-col">
+                    <h3>Gyms</h3>
+                    <ul>
+                        <li><a href="fitnesi.html?id=energym">Energym</a></li>
+                        <li><a href="fitnesi.html?id=flexgym">FlexGym</a></li>
+                        <li><a href="fitnesi.html?id=letsgo">LetsGo Gym</a></li>
+                        <li><a href="fitnesi.html?id=sevengym">SevenGym</a></li>
+                        <li><a href="fitnesi.html?id=powerpilates">PowerPilates KS</a></li>
+                        <li><a href="fitnesi.html?id=crossfit">CrossFit Prishtina</a></li>
+                        <li><a href="fitnesi.html?id=jjkick">JJKick Boxing</a></li>
+                    </ul>
+                </section>
+            </div>
+            <p class="footer-bottom">&copy; <span id="year">2026</span> ALLINGYMS. Project for the course Web Design and Development.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

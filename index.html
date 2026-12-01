@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A catalogue of gyms with hours, prices and details.">
+    <title>ALLINGYMS | Find your gym</title>
+    <meta name="theme-color" content="#0b0c0e">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header inner">
+            <a class="logo" href="index.html" aria.label="ALLINGYMS - Home">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M4 18v12M10 12v24M38 12v24M44 18v12M10 12v24M38 12v24M44 18v12M10 24h28"/></svg>
+                <span>ALL</span class="accent">IN</span>GYMS</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776</button>
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" class="asctive" aria-current="page">Home</a></li>
+                    <li><a href="fitnesat.html">Gyms</a></li>
+                    <li><a href="login.hmtl">Log in</a></li>
+                    <li><a href="register.html" class="nav-cta">Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="slider" id="slider" aria-label="Featured gyms">
+            <article class="slide active">
+                <img src="images/energym.jpg" alt="Inside Energym" style="object-position:50% 45%">
+                <div class="slide-content">
+                    <span class="eyebrow">Free Weights &amp; Power</span>
+                    <h1>Energym</h1>
+                    <p>Darkness, iron and pure energy.</p>
+                    <a class="btn" href="fitnesi.html?id=energym">View details</a>
+                </div>
+            </article>
+            <article class="slide">
+                <img src="images/flexgym.jpg" alt="Inside FlexGym" style="object-position:50% 60%">
+                <div class="slide-content">
+                    <span class="eyebrow">Big Hall &amp; Machines</span>
+                    <h1>FlexGym</h1>
+                    <p>Endless space for every workout.</p>
+                    <a class="btn" href="fitnesi.html?id=flexgym">View details</a>
+                </div>
+            </article>
+            <article class="slide">
+                <img src="images/letsgo.jpg" alt="Inside LetsGo Gym" style="object-position:50% 55%">
+                <div class="slide-content">
+                    <span class="eyebrow">Cardio &amp; Machines</span>
+                    <h1>LetsGo Gym</h1>
+                    <p>Ready? Let's go.</p>
+                    <a class="btn" href="fitnesi.html?id=letsgo">View details</a>
+                </div>
+            </article>
+            <article class="slide">
+                <img src="images/sevengy.jpg" alt="Inside SevenGym" style="object-position:50% 40%">
+                <div class = slide-content>
+                    <span class="eyebrow">Fitness &amp; Community</span>
+                    <h1>SevenGym</h1>
+                    <p>Seven days, one community.</p>
+                    <a class="btn" href="fitnesi.html?id=sevengym">View details</a>
+                </div>
+            </article>
+            <article class="slide">
+                <img src="images/powerpilates.jpg" alt="Inside PowerPilates KS" style="object-position:50% 60%">
+                <div class="slide-content">
+                    <span class="eyebrow">Pilates &amp; Reformer</span>
+                    <h1>PowerPilates KS</h1>
+                    <p>Move with control,breathe with focus.</p>
+                    <a class="btn" href="fitnesi.html?id=powerpilates">View details</a>
+                </div>
+            </article>
+            <article class="slide">
+                <img src="images/crossfit.jpg" alt="Inside CrossFit Prishtina" style="object-position:50% 20%">
+                <div class="slide-content">
+                    <span class="eyebrow">CrossFit &amp; Functional</span>
+                    <h1>CrossFit Prishtina</h1>
+                    <p>Raw space. Real work</p>
+                    <a class="btn" href="fitnesi.html?id=crossfit">View details</a>
+                </div>
+            </article>
+            <article class="slide">
+                <img src="images/jjkick.jpg" alt="Inside JJKick Boxing" style="object-position:50% 50%">
+                <div class="slide-content">
+                    <span class="eyebrow">Kickboxing &amp; Boxing</span>
+                    <h1>JJKick Boxing</h1>
+                    <p>Hit hard. Train harder</p>
+                    <a class="btn" href="fitnesi.html?id=jjkick">View details</a>
+                </div>
+            </article>
+            <button class="slider-btn prev" id="prevBtn" aria-label="Previous slide">&#10094;</button>
+            <button class="slider-btn next" id="nextBtn" aria-label="Next slide">&#10095</button>
+            <div class="slider-dots" id="sliderDots">
+        </section>
+        <section class="section container">
+            <header class="section-head">
+                <div>
+                    <span class="eyebrow">Choose your gym</span>
+                    <h2>Our gyms</h2>
+                </div>
+                <p>Click a gym to see its hours, prices and what it offers.</p>
+            </header>
+            <div class="cards" id="kartat"></div>
+        </section>
+        <section class="section features">
+            <div class="container">
+                <header class="section-head">
+                    <div>
+                        <span class="eyebrow">Why ALLINGYMS</span>
+                        <h2>Everything in one place</h2>
+                    </div>
+                </header>
+                <div class="cards">
+                    <article class="feature">
+                        <h3>Compare</h3>
+                        <p>See gyms side by side in a simple table</p>
+                    </article>
+                    <article class="feature">
+                        <h3>Hours</h3>
+                        <p>Know when each gym opens before you leave home</p>
+                    </article>
+                    <article class="feature">
+                        <h3>Prices</h3>
+                        <p>Daily, monthly and 3-month plans listed clearly</p>
+                    </article>
+                    <article class="feature">
+                        <h3>Your account</h3>
+                        <p>Register for free and choose your preferred gym.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="cta-band">
+                <div>
+                    <h2>Ready to start?</h2>
+                    <p>Create your account in less than a minute.</p>
+                </div>
+                <a class="btn" href="register.html">Register now</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <section class="footer-col">
+                    <h3>ALLINGYMS</h3>
+                    <p>Find the gym that suits you and see all its information in one place</p>
+                </section>
+                <section class="footer-col">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="fitnesat.html">Gyms</a></li>
+                        <li><a href="login.html">Log in</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </section>
+                <section class="footer-col">
+                    <h3>Gyms</h3>
+                    <ul>
+                        <li><a href="fitnesi.html?id=energym">Energym</a></li>
+                        <li><a href="fitnesi.html?id=flexgym">FlexGym</a></li>
+                        <li><a href="fitnesi.html?id=letsgo">LetsGo Gym</a></li>
+                        <li><a href="fitnesi.html?id=sevengym">SevenGym</a></li>
+                        <li><a href="fitnesi.html?id=powerpilates">PowerPilates KS</a></li>
+                        <li><a href="fitnesi.html?id=crossfit">CrossFit Prishtina</a></li>
+                        <li><a href="fitnesi.html?id=jjkick">JJKick Boxing</a></li>
+                    </ul>
+                </section>
+            </div>
+            <p class="footer-bottom">&copy; <span id="year">2026</span> ALLINGYMS. Project for the course Web Design and Development.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/gyms.js"></script>
+    <script src="js/slider.js"></script>
+    
+</body>
+</html>
