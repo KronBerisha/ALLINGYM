@@ -147,3 +147,82 @@ margin-bottom: 6px;
 }
 
 .btn-block{ width: 100%; }
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: rgba(11, 12, 14, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 72px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+.log svg {
+    width: 34px;
+    height: 34px;
+    color: var(--accent);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.main-nav a {
+    display: block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    transition: color 0.2s , background-color 0.2s;
+}
+
+.main-nav a:hover{ color: var(--accent); }
+
+.main-nav a.active{
+    background-color: var(--accent);
+    color: #0b0c0e;
+}
+
+.main-nav a.nav-cta{
+   border: 2px solid var(--accent);
+   color: var(--accent);
+}
+
+.main-nav a.nav-cta:hover,
+    .main-nav a.nav-cta:active{
+    background-color: var(--accent);
+    color: #0b0c0e;
+}
+
+.menu-toggle{
+    display: none;
+    background-color: none;
+    border: 2px solid var(--line);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 1.4rem;
+    line-height: 1;
+    padding: 6px 10px;
+    cursor: pointer;
+}
