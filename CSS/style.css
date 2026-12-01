@@ -47,5 +47,67 @@ ul{
 }
 
 h1, h2, h3{
-
+font-family:Barlow Condensed, "Segoe UI" , "Arial Narrow", sans-serif;
+text-transform: uppercase;
+letter-spacing: 0.02em;
+line-height: 1.1;
 }
+
+h1 {
+    font-size: 3.2rem;
+}
+h2 {
+    font-size: 2.2rem;
+}
+h3 {
+    font-size: 1.4rem;
+}
+
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.accent{
+    color: var(--accent);
+}
+
+.section{
+    padding: 64px 0;
+}
+
+.section-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+ .section-head p {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.section-head p{
+    color: var(--muted);
+    max-width: 520px;
+}
+
+.eyebrow{
+Display: block;
+color: var(--accent);
+font-weight: 600;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+font-size: 0.8rem;
+margin-bottom: 6px;
+}
+
