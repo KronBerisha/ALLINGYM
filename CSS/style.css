@@ -47,7 +47,7 @@ ul{
 }
 
 h1, h2, h3{
-font-family:Barlow Condensed, "Segoe UI" , "Arial Narrow", sans-serif;
+font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
 text-transform: uppercase;
 letter-spacing: 0.02em;
 line-height: 1.1;
@@ -87,22 +87,13 @@ h3 {
     margin-bottom: 32px;
 }
 
- .section-head p {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 32px;
-}
-
 .section-head p{
     color: var(--muted);
     max-width: 520px;
 }
 
 .eyebrow{
-Display: block;
+display: block;
 color: var(--accent);
 font-weight: 600;
 letter-spacing: 0.15em;
@@ -174,13 +165,13 @@ margin-bottom: 6px;
     letter-spacing: 0.04em;
 }
 
-.log svg {
+.logo svg {
     width: 34px;
     height: 34px;
     color: var(--accent);
 }
 
-.main-nav {
+.main-nav ul {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -210,19 +201,19 @@ margin-bottom: 6px;
 }
 
 .main-nav a.nav-cta:hover,
-    .main-nav a.nav-cta:active{
+    .main-nav a.nav-cta.active{
     background-color: var(--accent);
     color: #0b0c0e;
 }
 
 .menu-toggle{
     display: none;
-    background-color: none;
+    background: none;
     border: 2px solid var(--line);
     border-radius: 8px;
     color: var(--text);
     font-size: 1.4rem;
     line-height: 1;
-    padding: 6px 10px;
+    padding: 6px 12px;
     cursor: pointer;
 }
