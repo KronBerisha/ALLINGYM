@@ -428,3 +428,75 @@ margin-bottom: 6px;
     background: linear-gradient(120deg, #1d2410, #14161a);
     border: 1px solid var(--accent);
 }
+
+.page-hero {
+    padding: 56px 0 24px;
+    border-bottom: 1px solid var(--line);
+    background: radial-gradient(circle at 80% 0%, #1b2210 0%, var(--bg) 60%);
+}
+
+.page-hero p {
+    color: var(--muted);
+    max-width: 620px;
+    margin-top: 10px;
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 16px;
+    margin: 32px 0;
+    padding: 20px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.filter-bar .field {
+    flex: 1 1 220px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--raidus);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 640px;
+}
+
+caption {
+    padding: 14px 16px;
+    text-align: left;
+    color: var(--muted);
+    font-size: 0.9rem;
+    caption-side: bottom;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+}
+
+thead th {
+    background-color: var(--bg-card);
+    color: var(--accent);
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+tbody tr:hover { backgorund-color: var(--bg-soft); }
+
+.empty-msg {
+    padding: 40px;
+    text-align: center;
+    color: var(--muted);
+    width: 100%;
+}
