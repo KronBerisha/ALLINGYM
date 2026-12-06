@@ -301,7 +301,7 @@ margin-bottom: 6px;
     height: 12px;
     border: 2px solid #fff;
     border-radius: 50%;
-    backround: transparent;
+    background: transparent;
     cursor: pointer;
     padding: 0;
 }
@@ -492,7 +492,7 @@ thead th {
     letter-spacing: 0.06em;
 }
 
-tbody tr:hover { backgorund-color: var(--bg-soft); }
+tbody tr:hover { background-color: var(--bg-soft); }
 
 .empty-msg {
     padding: 40px;
@@ -622,7 +622,7 @@ tbody tr:hover { backgorund-color: var(--bg-soft); }
     transition: background-color 0.2s;
 }
 
-.mini-gyms:hover { backgorund-color: var(--bg-soft); }
+.mini-gyms:hover { background-color: var(--bg-soft); }
 
 .mini-gym img {
     width: 56px;
@@ -642,7 +642,7 @@ tbody tr:hover { backgorund-color: var(--bg-soft); }
     justify-content: center;
     align-items: center;
     padding: 48px 20px;
-    backgorund: radial-gradient(circle at 20% 10%, #1b2210 0%, var(--bg) 55%);
+    background: radial-gradient(circle at 20% 10%, #1b2210 0%, var(--bg) 55%);
 }
 
 .auth-box {
