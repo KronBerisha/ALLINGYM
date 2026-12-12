@@ -240,6 +240,12 @@ margin-bottom: 6px;
     visibility: visible;
 }
 
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .slide::after {
     content: "";
     position: absolute;
@@ -259,6 +265,11 @@ margin-bottom: 6px;
     max-width: 620px;
     margin-left: max(20px,calc((100vw - 1200px) / 2 + 20px));
     padding-right: 20px;
+}
+
+.slide-content p {
+    color: #d3d6db;
+    font-size: 1.15rem;
 }
 
 .slider-btn {
@@ -408,7 +419,7 @@ margin-bottom: 6px;
     min-width: 220px;
     padding: 24px;
     border-left: 3px solid var(--accent);
-    background-color: var(--bg card);
+    background-color: var(--bg-card);
     border-radius: 0 var(--radius) var(--radius) 0;
 }
 
@@ -460,7 +471,7 @@ margin-bottom: 6px;
 .table-wrap {
     overflow-x: auto;
     border: 1px solid var(--line);
-    border-radius: var(--raidus);
+    border-radius: var(--radius);
 }
 
 table {
@@ -519,7 +530,7 @@ tbody tr:hover { background-color: var(--bg-soft); }
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gardient(0deg, var(--bg) 2%, rgba(11,12,14,0.35) 70%);
+    background: linear-gradient(0deg, var(--bg) 2%, rgba(11,12,14,0.35) 70%);
 }
 
 .detail-hero-text {
@@ -582,7 +593,7 @@ tbody tr:hover { background-color: var(--bg-soft); }
 }
 
 .check-list li {
-    flex: 1 1 calc(50% - 24);
+    flex: 1 1 calc(50% - 24px);
     min-width: 200px;
     padding-left: 26px;
     position: relative;
@@ -622,7 +633,7 @@ tbody tr:hover { background-color: var(--bg-soft); }
     transition: background-color 0.2s;
 }
 
-.mini-gyms:hover { background-color: var(--bg-soft); }
+.mini-gym:hover { background-color: var(--bg-soft); }
 
 .mini-gym img {
     width: 56px;
@@ -807,6 +818,9 @@ input[type="checkbox"] {
     margin-bottom: 12px;
 }
 
+.footer-col li { margin-bottom: 6px; color: var(--muted); }
+.footer-col a:hover { color: var(--accent); }
+
 .footer-bottom {
     margin-top: 28px;
     padding-top: 16px;
@@ -846,7 +860,7 @@ html { scroll-behavior: smooth; }
     overflow: hidden;
 }
 
-.strenght-bar span {
+.strength-bar span {
     display: block;
     height: 100%;
     width: 0;
@@ -879,7 +893,7 @@ html { scroll-behavior: smooth; }
     .detail-aside { position: static; }
 }
 
-@media screen and (max-width: 660px) {
+@media screen and (max-width: 600px) {
     h1 { font-size: 2.1rem; }
     h2 { font-size: 1.6rem; }
 
