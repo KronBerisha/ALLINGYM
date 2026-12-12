@@ -100,3 +100,30 @@ if (registerForm) {
     }
   });
 }
+
+const passInput = document.getElementById("password");
+const strengthFill = document.getElementById("strengthFill");
+const strengthText = document.getElementById("strengthText");
+
+
+function fuqia(fjalekalimi) {
+  let pike = 0;
+  if (fjalekalimi.length >= 8) pike++;
+  if (/[A-Z]/.test(fjalekalimi) && /[a-z]/.test(fjalekalimi)) pike++;
+  if (/[0-9]/.test(fjalekalimi)) pike++;
+  if (/[^A-Za-z0-9]/.test(fjalekalimi)) pike++;
+  return pike;
+}
+
+if (registerForm && passInput && strengthFill) {
+  const emrat = ["Very weak", "Weak", "Fair", "Good", "Strong"];
+  const ngjyrat = ["#ff5d5d", "#ff5d5d", "#ffb13d", "#a8d92f", "#c8ff3d"];
+
+  passInput.addEventListener("input", function () {
+    const v = passInput.value;
+    const pike = v ? fuqia(v) : 0;
+    strengthFill.style.width = (v ? (pike + 1) * 20 : 0) + "%";
+    strengthFill.style.backgroundColor = ngjyrat[pike];
+    strengthText.textContent = v ? "Password: " + emrat[pike] : "Password strength";
+  });
+}
