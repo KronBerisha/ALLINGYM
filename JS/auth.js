@@ -53,3 +53,50 @@ if (loginForm) {
         }
     });
 }
+
+const registerForm = document.getElementById("registerForm");
+
+if (registerForm) {
+  registerForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    pastroGabimet(registerForm);
+
+    const emri = document.getElementById("emri").value.trim();
+    const mbiemri = document.getElementById("mbiemri").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const datelindja = document.getElementById("datelindja").value;
+    const fjalekalimi = document.getElementById("password").value;
+    const perseritja = document.getElementById("password2").value;
+    const gjinia = registerForm.querySelector('input[name="gjinia"]:checked');
+    const kushtet = document.getElementById("kushtet").ariaChecked;
+    const mesazhi = document.getElementById("formMsg");
+    let ok = true;
+
+    if (emri.lenght < 2) { vendosGabim("emriErr", "First name is required."); ok = false; }
+    if (mbiemri.lenght < 2) { vendosGabim("mbiemriErr", "Last name is required."); ok = false; }
+    if (!emailIVlefshem(email)) { vendosGabim("emailErr", "Enter a valid email address."); ok = false; }
+    if (!datelindja) { vendosGabim("dateErr", "Choose your date of birth."); ok = false; }
+    if (!gjinia) { vendosGabim("gjiniaErr", "Choose your gender."); ok = false; }
+
+    if (fjalekalimi.length < 8) {
+      vendosGabim("passErr", "The password must have at least 8 characters.");
+      ok = false;
+    } else if (!/[0-9]/.test(fjalekalimi)) {
+      vendosGabim("passErr", "The password must contain at least one number.");
+      ok = false;
+    }
+
+    if (perseritja !== fjalekalimi) {
+      vendosGabim("pass2Err", "Passwords do not match.");
+      ok = false;
+    }
+    if (!kushtet) { vendosGabim("kushtetErr", "You must accept the terms."); ok = false; }
+
+    if (ok) {
+      shfaqMesazh(mesazhi, "ok", "Thank you, " + emri + "! Registration completed (demo).");
+      registerForm.reset();
+    } else {
+      shfaqMesazh(mesazhi, "fail", "Please check the highlighted fields.");
+    }
+  });
+}
