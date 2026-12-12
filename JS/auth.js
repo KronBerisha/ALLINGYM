@@ -68,12 +68,12 @@ if (registerForm) {
     const fjalekalimi = document.getElementById("password").value;
     const perseritja = document.getElementById("password2").value;
     const gjinia = registerForm.querySelector('input[name="gjinia"]:checked');
-    const kushtet = document.getElementById("kushtet").ariaChecked;
+    const kushtet = document.getElementById("kushtet").ariachecked;
     const mesazhi = document.getElementById("formMsg");
     let ok = true;
 
-    if (emri.lenght < 2) { vendosGabim("emriErr", "First name is required."); ok = false; }
-    if (mbiemri.lenght < 2) { vendosGabim("mbiemriErr", "Last name is required."); ok = false; }
+    if (emri.length < 2) { vendosGabim("emriErr", "First name is required."); ok = false; }
+    if (mbiemri.length < 2) { vendosGabim("mbiemriErr", "Last name is required."); ok = false; }
     if (!emailIVlefshem(email)) { vendosGabim("emailErr", "Enter a valid email address."); ok = false; }
     if (!datelindja) { vendosGabim("dateErr", "Choose your date of birth."); ok = false; }
     if (!gjinia) { vendosGabim("gjiniaErr", "Choose your gender."); ok = false; }
